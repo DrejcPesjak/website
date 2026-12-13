@@ -1,3 +1,8 @@
+GoDigital 2026 - AI. Vaš novi sodelavec : GZS (8. 12. 2026, Brdo pri Kranju) [technical support for AIDA, the AI panelist built at IJS]
+From Scores to Evidence - Robust Evaluation of Foundation Models : Tome Eftimov (1. 12. 2026, IJS LJ)
+Data Science Talks - Building AI Agents That Actually Work : Larsen Cundrič (24. 11. 2026, UL FRI)
+Philosophy Students' Symposium 2026: Philosophy & Artificial Intelligence (12. - 13. 11. 2026, FF UM Maribor)
+Representations in Minds, Brains, and AI : Stephan Pohl and Wei Ji Ma (11. 11. 2026, online)
 Data Science Talks #1 : Data Science@UL-FRI (27. 10. 2026, Teads LJ)
 Mostovi umetne inteligence - od algoritma do podjetništva : 50. konferenca SSK (21. 10. 2026, IJS LJ)
 Claude Ljubljana Meetup #2 - Claude at Work : SLOAI (15. 10. 2026, Teads LJ)

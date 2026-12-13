@@ -1,3 +1,11 @@
+Weights You Can Edit. Models You Can Extend.
+https://drejcpesjak.github.io/weights-you-can-edit/
+date: 2026-12-11
+tags: weight-space programming, implants
+note: LLM Dojo interactive talk on weight-space programming and neural implants, with the News Art Pi and blackjack implant experiments.
+
+---
+
 Technical AI Safety - From Real-World Risks to Debugging Your Own LLM
 https://docs.google.com/presentation/d/1gHAE8wNmjuEu1MM1FNCHRScGQBL2vMWius-kbehy8ho/edit?usp=sharing
 date: 2026-10-21

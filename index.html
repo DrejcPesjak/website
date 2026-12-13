@@ -156,6 +156,20 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-8">
           <article class="flex flex-col overflow-hidden rounded-lg border border-gray-700 bg-gray-800">
+            <img src="pic/blackjack-implant.webp" alt="Pixel-art blackjack table with LLM players and an Inspector panel" class="h-44 w-full bg-gray-900 object-cover">
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="text-xl font-bold text-white">LLM Implants: Blackjack</h3>
+              <p class="text-gray-300 mt-2">A hand-written 74-neuron card counter plugged into a frozen Qwen3-4B. With the implant, 99 of 100 bets match a scripted Hi-Lo counter, against 9 of 100 without it.</p>
+              <div class="flex flex-wrap gap-2 mt-4"><span class="inline-flex items-center rounded-full border border-gray-700 bg-gray-900 px-3 py-1 text-sm text-gray-300">implants</span><span class="inline-flex items-center rounded-full border border-gray-700 bg-gray-900 px-3 py-1 text-sm text-gray-300">Qwen</span><span class="inline-flex items-center rounded-full border border-gray-700 bg-gray-900 px-3 py-1 text-sm text-gray-300">weight-space</span></div>
+              <div class="mt-auto flex gap-4 pt-5">
+                <a href="https://github.com/DrejcPesjak/llm-implants-blackjack" class="font-bold text-white underline hover:text-red-300" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://drejcpesjak.github.io/weights-you-can-edit/" class="font-bold text-white underline hover:text-red-300" target="_blank" rel="noopener noreferrer">Slides</a>
+                <a href="https://x.com/Drejc_P/status/2132127330118365649" class="font-bold text-white underline hover:text-red-300" target="_blank" rel="noopener noreferrer">X thread</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col overflow-hidden rounded-lg border border-gray-700 bg-gray-800">
             <img src="pic/scaling-monosemanticity.png" alt="Scaling Monosemanticity on LLaMA" class="h-44 w-full bg-gray-900 object-cover">
             <div class="flex flex-1 flex-col p-5">
               <h3 class="text-xl font-bold text-white">Scaling Monosemanticity on LLaMA</h3>
@@ -331,6 +345,16 @@
           <h3 class="mb-4 text-xl font-extrabold text-white">Research Tools and Simulations</h3>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
             <article class="grid grid-cols-1 gap-4 rounded-lg border border-gray-700 bg-gray-800 p-4 sm:grid-cols-3">
+              <img src="pic/news-art-pi.webp" alt="Raspberry Pi 2 driving a screen with an AI-illustrated news headline" class="h-44 w-full rounded bg-gray-800 object-cover sm:h-28">
+              <div class="sm:col-span-2">
+                <div class="text-sm font-bold uppercase tracking-wide text-gray-400">Edge image generation</div>
+                <h4 class="text-xl font-bold text-white mt-1">Image Generation on a Raspberry Pi 2</h4>
+                <p class="text-gray-300 mt-2">An image model shrunk from 5 GB to about 250 MiB of memory, a 20x reduction, so a 1 GB Raspberry Pi 2 can illustrate live news headlines fully on-device.</p>
+                <div class="flex flex-wrap gap-4"><a href="https://github.com/DrejcPesjak/news-art-pi" class="font-bold text-white underline hover:text-red-300" target="_blank" rel="noopener noreferrer">View code</a><a href="https://x.com/Drejc_P/status/2128870186732146920" class="font-bold text-white underline hover:text-red-300" target="_blank" rel="noopener noreferrer">X post 1</a><a href="https://x.com/Drejc_P/status/2127414627726213404" class="font-bold text-white underline hover:text-red-300" target="_blank" rel="noopener noreferrer">X post 2</a></div>
+              </div>
+            </article>
+
+            <article class="grid grid-cols-1 gap-4 rounded-lg border border-gray-700 bg-gray-800 p-4 sm:grid-cols-3">
               <img src="pic/agentbelief.webp" alt="Agentic belief propagation" class="h-44 w-full rounded bg-gray-800 object-cover sm:h-28">
               <div class="sm:col-span-2">
                 <div class="text-sm font-bold uppercase tracking-wide text-gray-400">Multi-agent simulation</div>
@@ -486,9 +510,29 @@
           <details class="timeline-year rounded-lg border border-gray-700 bg-gray-900" open>
             <summary class="flex cursor-pointer items-center gap-4 p-4">
               <span class="text-2xl font-extrabold text-red-400">2026</span>
-              <span class="ml-auto text-sm font-semibold text-gray-400">23 events</span>
+              <span class="ml-auto text-sm font-semibold text-gray-400">28 events</span>
             </summary>
             <ul class="divide-y divide-gray-800 border-t border-gray-800">
+              <li class="grid gap-1 px-4 py-3 sm:grid-cols-5 sm:gap-4">
+                <span class="font-semibold text-white sm:col-span-3">GoDigital 2026 - AI. Vaš novi sodelavec: GZS<span class="block text-sm font-normal text-gray-400">Technical support for AIDA, the AI panelist built at IJS</span></span>
+                <span class="text-sm text-gray-400 sm:col-span-2">8. 12. 2026, Brdo pri Kranju</span>
+              </li>
+              <li class="grid gap-1 px-4 py-3 sm:grid-cols-5 sm:gap-4">
+                <span class="font-semibold text-white sm:col-span-3">From Scores to Evidence - Robust Evaluation of Foundation Models: Tome Eftimov</span>
+                <span class="text-sm text-gray-400 sm:col-span-2">1. 12. 2026, IJS LJ</span>
+              </li>
+              <li class="grid gap-1 px-4 py-3 sm:grid-cols-5 sm:gap-4">
+                <span class="font-semibold text-white sm:col-span-3">Data Science Talks - Building AI Agents That Actually Work: Larsen Cundrič</span>
+                <span class="text-sm text-gray-400 sm:col-span-2">24. 11. 2026, UL FRI</span>
+              </li>
+              <li class="grid gap-1 px-4 py-3 sm:grid-cols-5 sm:gap-4">
+                <span class="font-semibold text-white sm:col-span-3">Philosophy Students' Symposium 2026: Philosophy &amp; Artificial Intelligence</span>
+                <span class="text-sm text-gray-400 sm:col-span-2">12. - 13. 11. 2026, FF UM Maribor</span>
+              </li>
+              <li class="grid gap-1 px-4 py-3 sm:grid-cols-5 sm:gap-4">
+                <span class="font-semibold text-white sm:col-span-3">Representations in Minds, Brains, and AI: Stephan Pohl and Wei Ji Ma</span>
+                <span class="text-sm text-gray-400 sm:col-span-2">11. 11. 2026, online</span>
+              </li>
               <li class="grid gap-1 px-4 py-3 sm:grid-cols-5 sm:gap-4">
                 <span class="font-semibold text-white sm:col-span-3">Data Science Talks #1: Data Science@UL-FRI</span>
                 <span class="text-sm text-gray-400 sm:col-span-2">27. 10. 2026, Teads LJ</span>
